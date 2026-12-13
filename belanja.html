@@ -1,0 +1,310 @@
+﻿<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belanja - RIJAL BAKERY</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top-navbar">
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"
+            ><img src="images/logo.svg" alt="RIJAL BAKERY"
+          /></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbars-rs-food"
+            aria-controls="navbars-rs-food"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbars-rs-food">
+            <ul class="navbar-nav ml-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tentang.html">Tentang Kami</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="testimony.html">Testimony</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="lokasi.html">Lokasi</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="belanja.html"
+                  >Belanja <span class="cart-badge" id="badge">0</span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="all-page-title page-breadcrumb">
+      <div class="container text-center">
+        <div class="row">
+          <div class="col-lg-12">
+            <h1>Cara Order</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section-box">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="heading-title text-center">
+              <h2>Reservasi Online</h2>
+              <p>
+                Pesan langsung melalui kanal resmi atau isi keranjang pesanan di
+                bawah ini
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-4">
+            <a
+              class="btn btn-lg btn-primary btn-block bgmaroon btn-reservasi"
+              href="https://api.whatsapp.com/send?phone=6281384834149"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="channel-icon"
+                ><i class="fa fa-whatsapp" aria-hidden="true"></i
+              ></span>
+              Whatsapp
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <a
+              class="btn btn-lg btn-primary btn-block bgmaroon btn-reservasi"
+              href="https://gofood.link/u/r51b"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="channel-icon"
+                ><i class="fa fa-cutlery" aria-hidden="true"></i
+              ></span>
+              GoFood Rijal Bakery Anyar
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <a
+              class="btn btn-lg btn-primary btn-block bgmaroon btn-reservasi"
+              href="https://gofood.link/a/yM9e3go"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="channel-icon"
+                ><i class="fa fa-cutlery" aria-hidden="true"></i
+              ></span>
+              GoFood Rijal Bakery Cikoneng
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <a
+              class="btn btn-lg btn-primary btn-block bgmaroon btn-reservasi"
+              href="https://gofood.link/u/yPyzD"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="channel-icon"
+                ><i class="fa fa-cutlery" aria-hidden="true"></i
+              ></span>
+              GoFood Rijal Bakery Serang
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-4">
+            <a
+              class="btn btn-lg btn-primary btn-block bgmaroon btn-reservasi"
+              href="https://food.grab.com/id/en/restaurant/"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="channel-icon"
+                ><i class="fa fa-shopping-bag" aria-hidden="true"></i
+              ></span>
+              GrabFood
+            </a>
+          </div>
+        </div>
+
+        <!-- Keranjang & Form Pemesanan -->
+        <div class="order-section-card" id="keranjang">
+          <h3>Keranjang Pesanan</h3>
+          <div class="table-responsive">
+            <table class="table cart-table">
+              <thead>
+                <tr>
+                  <th>Produk</th>
+                  <th>Harga</th>
+                  <th>Jumlah</th>
+                  <th>Subtotal</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="isi-keranjang"></tbody>
+            </table>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-lg-7 mb-4">
+              <h4 class="mb-3" style="color: #6f422e">Data Pemesan</h4>
+              <form id="form-pesan" novalidate>
+                <div class="form-group">
+                  <label for="nama">Nama Lengkap</label>
+                  <input
+                    id="nama"
+                    class="form-control"
+                    autocomplete="name"
+                    placeholder="Nama lengkap pemesan"
+                  />
+                  <span class="err" id="e-nama"></span>
+                </div>
+                <div class="form-group">
+                  <label for="hp">No. HP / WhatsApp</label>
+                  <input
+                    id="hp"
+                    type="tel"
+                    class="form-control"
+                    placeholder="08xxxxxxxxxx"
+                  />
+                  <span class="err" id="e-hp"></span>
+                </div>
+                <div class="form-group">
+                  <label for="alamat">Alamat Pengantaran</label>
+                  <textarea
+                    id="alamat"
+                    class="form-control"
+                    rows="3"
+                    placeholder="Alamat lengkap pengantaran"
+                  ></textarea>
+                  <span class="err" id="e-alamat"></span>
+                </div>
+                <div class="form-group">
+                  <label for="tgl">Tanggal Pengambilan / Pengantaran</label>
+                  <input id="tgl" type="date" class="form-control" />
+                  <span class="err" id="e-tgl"></span>
+                </div>
+                <button type="submit" class="btn btn-lg bgmaroon">
+                  Pesan Sekarang
+                </button>
+              </form>
+              <div id="struk" hidden></div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="ringkas-box">
+                <h4 class="mb-3" style="color: #6f422e">
+                  Ringkasan Pembayaran
+                </h4>
+                <p><span>Subtotal</span><span id="sub">Rp 0</span></p>
+                <p>
+                  <span>Diskon 10% (min. Rp 100.000)</span
+                  ><span id="dis">Rp 0</span>
+                </p>
+                <p class="total-row">
+                  <span>Total Bayar</span><span id="tot">Rp 0</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section class="contact-imfo-box">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <i class="fa fa-volume-control-phone main-icon" aria-hidden="true"></i>
+            <div class="overflow-hidden">
+              <h4>Telepon</h4>
+              <p class="lead">081384834149</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <i class="fa fa-envelope main-icon" aria-hidden="true"></i>
+            <div class="overflow-hidden">
+              <h4>Email</h4>
+              <p class="lead"><a href="mailto:mrijalahnaf655@gmail.com">mrijalahnaf655@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <i class="fa fa-map-marker main-icon" aria-hidden="true"></i>
+            <div class="overflow-hidden">
+              <h4>Lokasi</h4>
+              <p class="lead">Kp. Salatuhur, RT.01/RW.01, Cikoneng, Kec. Anyar, Kabupaten Serang, Banten 42166</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <footer class="footer-area bg-f">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h3>Tentang Kami</h3>
+            <p>Rijal Bakery menghadirkan aneka roti, cake, chiffon, snack box, dan parcel berkualitas halal untuk setiap momen spesial Anda.</p>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h3>Jam Operasional</h3>
+            <p>Senin - Minggu : 07.00 - 21.00 WIB</p>
+            <p>Layanan Order Online : 08.00 - 20.00 WIB</p>
+          </div>
+          <div class="col-lg-4 col-md-12 mb-4">
+            <h3>Informasi Kontak</h3>
+            <p>Kp. Salatuhur, RT.01/RW.01, Cikoneng, Kec. Anyar, Kabupaten Serang, Banten 42166</p>
+            <p>Telp / WA: 081384834149</p>
+            <p><a href="mailto:mrijalahnaf655@gmail.com">mrijalahnaf655@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <p>All Rights Reserved. &copy; 2026 Rijal Bakery</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#" id="back-to-top" title="Kembali ke atas"
+      ><i class="fa fa-arrow-up" aria-hidden="true"></i
+    ></a>
+    <div id="toast" role="status"></div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

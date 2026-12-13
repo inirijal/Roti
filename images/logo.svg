@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" width="220" height="90" role="img" aria-label="Rijal Bakery">
+  <ellipse cx="110" cy="45" rx="104" ry="40" fill="#6f422e" stroke="#cfa671" stroke-width="2.5"/>
+  <ellipse cx="110" cy="45" rx="98" ry="34" fill="none" stroke="#cfa671" stroke-width="1" stroke-dasharray="3 2" opacity="0.7"/>
+  <!-- Cherry accent -->
+  <circle cx="106" cy="20" r="4.5" fill="#d63031"/>
+  <path d="M106 16 Q110 10 115 11" fill="none" stroke="#8bc34a" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="95" y="47" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', cursive, serif" font-size="35" font-style="italic" font-weight="bold" fill="#f5d061">Rijal</text>
+  <text x="148" y="65" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', cursive, serif" font-size="22" font-style="italic" fill="#cfa671">Bakery</text>
+</svg>
